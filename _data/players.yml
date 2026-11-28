@@ -150,7 +150,7 @@
     pfr: StinDe00
   stats:
     - "Int: 16"
-    - "Cmp% When Targeted: 49.3%"
+    - "Cmp% When Targeted: 49.7%"
     - "Tackles: 194"
     - "All-Pro: 1"
   hof_pace:
@@ -170,7 +170,7 @@
   stats:
     - "Sacks: 41.5"
     - "Tackles: 161"
-    - "Pressures: 104"
+    - "Pressures: 124"
     - "Pro Bowls: 2"
   hof_pace:
     - "vs HOF: *"
