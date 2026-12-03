@@ -130,9 +130,9 @@
   ids:
     espn_nba: 4871144
   stats:
-    - "Points: 6,471"
-    - "Rebounds: 3,254"
-    - "Assists: 1,740"
+    - "Points: 6,490"
+    - "Rebounds: 3,264"
+    - "Assists: 1,748"
     - "All-Star: 1"
   hof_pace:
     - "vs HOF: *"
@@ -150,7 +150,7 @@
     pfr: StinDe00
   stats:
     - "Int: 16"
-    - "Cmp% When Targeted: 49.7%"
+    - "Cmp% When Targeted: 50.5%"
     - "Tackles: 199"
     - "All-Pro: 1"
   hof_pace:
@@ -186,9 +186,9 @@
   ids:
     espn_nba: 3202
   stats:
-    - "Points: 33,037"
-    - "Rebounds: 8,367"
-    - "Assists: 5,354"
+    - "Points: 33,060"
+    - "Rebounds: 8,373"
+    - "Assists: 5,363"
     - "MVPs: 1"
   hof_pace:
     - "vs HOF: Top 5 SF all-time"
