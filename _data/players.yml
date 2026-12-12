@@ -130,9 +130,9 @@
   ids:
     espn_nba: 4871144
   stats:
-    - "Points: 6,525"
-    - "Rebounds: 3,276"
-    - "Assists: 1,756"
+    - "Points: 6,546"
+    - "Rebounds: 3,286"
+    - "Assists: 1,767"
     - "All-Star: 1"
   hof_pace:
     - "vs HOF: *"
@@ -186,9 +186,9 @@
   ids:
     espn_nba: 3202
   stats:
-    - "Points: 33,075"
-    - "Rebounds: 8,374"
-    - "Assists: 5,366"
+    - "Points: 33,108"
+    - "Rebounds: 8,377"
+    - "Assists: 5,374"
     - "MVPs: 1"
   hof_pace:
     - "vs HOF: Top 5 SF all-time"
