@@ -94,7 +94,7 @@
     pfr: HuntDa01
   stats:
     - "Sacks: 119.5"
-    - "Tackles: 544"
+    - "Tackles: 551"
     - "Pro Bowls: 5"
     - "All-Pro: 1"
   hof_pace:
@@ -130,9 +130,9 @@
   ids:
     espn_nba: 4871144
   stats:
-    - "Points: 6,604"
-    - "Rebounds: 3,305"
-    - "Assists: 1,790"
+    - "Points: 6,630"
+    - "Rebounds: 3,315"
+    - "Assists: 1,797"
     - "All-Star: 1"
   hof_pace:
     - "vs HOF: *"
@@ -151,7 +151,7 @@
   stats:
     - "Int: 16"
     - "Cmp% When Targeted: 50.9%"
-    - "Tackles: 208"
+    - "Tackles: 214"
     - "All-Pro: 1"
   hof_pace:
     - "vs HOF: *"
@@ -169,7 +169,7 @@
     pfr: AndeWi01
   stats:
     - "Sacks: 41.5"
-    - "Tackles: 166"
+    - "Tackles: 168"
     - "Pressures: 127"
     - "Pro Bowls: 2"
   hof_pace:
@@ -186,9 +186,9 @@
   ids:
     espn_nba: 3202
   stats:
-    - "Points: 33,198"
-    - "Rebounds: 8,391"
-    - "Assists: 5,389"
+    - "Points: 33,219"
+    - "Rebounds: 8,392"
+    - "Assists: 5,391"
     - "MVPs: 1"
   hof_pace:
     - "vs HOF: Top 5 SF all-time"
