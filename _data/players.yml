@@ -130,9 +130,9 @@
   ids:
     espn_nba: 4871144
   stats:
-    - "Points: 6,721"
-    - "Rebounds: 3,352"
-    - "Assists: 1,814"
+    - "Points: 6,738"
+    - "Rebounds: 3,362"
+    - "Assists: 1,823"
     - "All-Star: 1"
   hof_pace:
     - "vs HOF: *"
@@ -151,7 +151,7 @@
   stats:
     - "Int: 16"
     - "Cmp% When Targeted: 50.8%"
-    - "Tackles: 216"
+    - "Tackles: 215"
     - "All-Pro: 1"
   hof_pace:
     - "vs HOF: *"
@@ -169,7 +169,7 @@
     pfr: AndeWi01
   stats:
     - "Sacks: 42.5"
-    - "Tackles: 170"
+    - "Tackles: 171"
     - "Pressures: 131"
     - "Pro Bowls: 2"
   hof_pace:
